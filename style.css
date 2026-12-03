@@ -66,3 +66,13 @@ nav a {
 	<p>Borraccia in acciaio.</p>
     <p><strong>Prezzo:</strong> 12,90 €</p>
 </div>
+body {
+	max-width: 1100px;
+	margin: 0 auto;
+	padding: 20px;
+}
+nav a:hover {
+	color: blue;
+}
+<a class="pulsante" href="prodotti.html">Scopri i prodotti</a>
+
