@@ -1,6 +1,6 @@
 body {
 	background-color: #E6E6FA;
-	font-family: Arial, sans-serif;
+	font-family: 'Helvetica', sans-serif;
 	color: #222222;
 }
  
@@ -10,7 +10,7 @@ h1 {
 }
  
 nav {
-	background-color: #174a7e;
+	background-color: #E6E6FA;
 	padding: 15px;
 }
  
