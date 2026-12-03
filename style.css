@@ -1,21 +1,24 @@
 body {
 	background-color: #FFFFFF;
 	font-family: 'Helvetica', sans-serif;
-	color: #FFFFFF;
+	color: #222222;
 }
  
 h1 {
 	color: #174a7e;
+	font-family: 'Helvetica', sans-serif;
 	text-align: center;
 }
  
 nav {
 	background-color: #E6E6FA;
+	font-family: 'Helvetica', sans-serif;
 	padding: 15px;
 }
  
 nav a {
 	color: white;
+	font-family: 'Helvetica', sans-serif;
 	margin-right: 20px;
 }
 .prodotto {
