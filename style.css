@@ -30,3 +30,39 @@ nav a {
 	max-width: 200px;
 	height: auto;
 }
+<div class="prodotto">
+	<h2>Maglietta Tecnica</h2>
+	<img src="https://images.napali.app/global/roxy-products/all/default/xlarge/erjkt04339_roxy,w_kvj0_frt1.jpg" alt="Maglietta Tecnica">
+	<p>Maglietta tecnica leggera, ideale per la corsa e l'allenamento intenso.</p>
+    <p><strong>Prezzo:</strong> 19,90 €</p>
+</div>
+<div class="prodotto">
+	<h2>Felpa Sportiva</h2>
+	<img src="https://www.ciessepiumini.com/wp-content/uploads/2026/08/ILARY-2.0-BASIC-HOODY-FULL-ZIP_263CPWF53089_C9E30X_206XXN_2-1-720x1080.jpg" alt="Felpa sportiva">
+	<p>Felpa comoda con cappuccio e tasca.</p>
+    <p><strong>Prezzo:</strong> 39,90 €</p>
+</div>
+<div class="prodotto">
+	<h2>Pantaloni Sportivi</h2>
+	<img src="https://cipoandbaxx.com/cdn/shop/files/sweatpants-26693.jpg?v=1759134237&width=1214" alt="Pantaloni Sportivi">
+	<p>Pantaloni sportivi che garantiscono la massima libertà di movimento durante ogni tipo di esercizio fisico.</p>
+    <p><strong>Prezzo:</strong> 29,90 €</p>
+</div>
+<div class="prodotto">
+	<h2>Cappellino</h2>
+	<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3uyuQyQnGDLj0ErPwDBypVGryycBjFLPJKNr3OmA9pWgG15n43GV7ZHH2&s=10" alt="Cappellino">
+	<p>Cappellino regolabile con fascia interna assorbi-sudore.</p>
+    <p><strong>Prezzo:</strong> 15,90 €</p>
+</div>
+<div class="prodotto">
+	<h2>Borsa palestra</h2>
+	<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIYEQ_pqoH5DPX1GIUXC6ZmaOd8ynIRG_XlMe89Zg56w&s=10" alt="Borsa palestra">
+	<p>Borsa resistente con scomparto separato per le scarpe e tracolla imbottita.</p>
+    <p><strong>Prezzo:</strong> 34,90 €</p>
+</div>
+<div class="prodotto">
+	<h2>Borraccia</h2>
+	<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmASOp7tXw_eUKryHXoFQdZrrqZ2JPjJyUgOcfTIAWog&s=10" alt="Borraccia">
+	<p>Borraccia in acciaio.</p>
+    <p><strong>Prezzo:</strong> 12,90 €</p>
+</div>
