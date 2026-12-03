@@ -1,1 +1,80 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contatti -VYRO Active</title>
+    <!-- Se usi un foglio di stile esterno, collegalo qui -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Stile di base nel caso non avessi ancora un file style.css */
+        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 0; color: #333; }
+        header { background: #2c3e50; color: #fff; padding: 1rem 0; text-align: center; }
+        nav ul { list-style: none; padding: 0; }
+        nav ul li { display: inline; margin: 0 15px; }
+        nav ul li a { color: #fff; text-decoration: none; font-weight: bold; }
+        nav ul li a.attivo { text-decoration: underline; }
+        main { max-width: 800px; margin: 20px auto; padding: 0 20px; }
+        .info-contatti { background: #f4f4f4; padding: 20px; border-radius: 5px; margin-bottom: 20px; }
+        form { display: flex; flex-direction: column; gap: 10px; }
+        input, textarea { padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 16px; }
+        button { padding: 10px 15px; background: #2c3e50; color: #fff; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; }
+        button:hover { background: #34495e; }
+        footer { text-align: center; padding: 20px; background: #eee; margin-top: 40px; }
+    </style>
+</head>
+<body>
 
+    <header>
+        <h1>VYRO Active S.r.l.</h1>
+        <!-- MENU DI NAVIGAZIONE -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="chi-siamo.html">Chi Siamo</a></li>
+                <li><a href="contatti.html" class="attivo">Contatti</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Contattaci</h2>
+        <p>Hai domande o vuoi richiedere un preventivo? Ecco dove puoi trovarci:</p>
+
+        <!-- Sezione recapiti fittizi -->
+        <section class="info-contatti">
+            <h3>I nostri recapiti</h3>
+            <ul>
+                <li><strong>Indirizzo:</strong> Via Roma 123, 20100 Milano (MI)</li>
+                <li><strong>Telefono:</strong> +39 02 12345678</li>
+                <li><strong>Email:</strong> <a href="mailto:info@VYRO Active-fittizia.it">info@VYRO Active-fittizia.it</a></li>
+                <li><strong>PEC:</strong> VYRO Active@pec-fittizia.it</li>
+                <li><strong>Partita IVA:</strong> 01234567890</li>
+                <li><strong>Orari:</strong> Lun - Ven: 09:00 - 13:00 / 14:00 - 19:00</li>
+            </ul>
+        </section>
+
+        <!-- Modulo di contatto -->
+        <section>
+            <h3>Energia in movimento, stile in ogni allenamento.</h3>
+            <form action="#" method="post">
+                <label for="nome">Nome e Cognome:</label>
+                <input type="text" id="nome" name="nome" placeholder="Es. Mario Rossi" required>
+
+                <label for="email">La tua Email:</label>
+                <input type="email" id="email" name="email" placeholder="Es. mario.rossi@email.it" required>
+
+                <label for="messaggio">Messaggio:</label>
+                <textarea id="messaggio" name="messaggio" rows="5" placeholder="Scrivi qui la tua richiesta..." required></textarea>
+
+                <button type="submit">Invia Messaggio</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 VYRO ActiveS.r.l. - Energia in movimento, stile in ogni allenamento.</p>
+    </footer>
+
+</body>
+</html>
