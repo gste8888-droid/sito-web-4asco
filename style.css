@@ -74,7 +74,6 @@ body {
 nav a:hover {
 	color: blue;
 }
-<a class="pulsante" href="prodotti.html">Scopri i prodotti</a>
 .pulsante {
 	display: inline-block;
 	background-color: #174a7e;
